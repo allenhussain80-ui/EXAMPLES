@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StreetMode Store</title>
+<style>
+  body { margin:0; font-family:'Arial', sans-serif; background:#fff; color:#111; overflow-x:hidden; }
+  a { text-decoration:none; color:inherit; }
+
+  /* Header */
+  header { background:#111; color:#fff; padding:20px 40px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:10; }
+  header h1 { font-size:1.8em; margin:0; transition:0.3s; }
+  header h1:hover { color:#e50914; }
+  nav a { margin-left:20px; font-weight:bold; color:#fff; transition:0.3s; }
+  nav a:hover { color:#e50914; }
+
+  /* Hero Section */
+  .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:120px 20px; background:#000; color:#fff; position:relative; overflow:hidden; }
+  .hero h2 { font-size:2.8em; margin-bottom:10px; opacity:0; transform:translateY(-50px); transition:0.8s; }
+  .hero p { font-size:1.3em; margin-bottom:20px; color:#ccc; max-width:600px; opacity:0; transform:translateY(-50px); transition:0.8s; }
+  .cta-btn { background:#e50914; color:#fff; padding:15px 35px; font-size:1em; font-weight:bold; border-radius:5px; transition:0.3s, transform 0.8s; opacity:0; transform:translateY(-50px); }
+  .cta-btn:hover { background:#fff; color:#111; transform:scale(1.05); }
+
+  /* Products Section */
+  .products { max-width:1200px; margin:80px auto; display:flex; flex-wrap:wrap; justify-content:space-around; gap:30px; padding:0 20px; }
+  .product-card { border:1px solid #ccc; border-radius:8px; width:280px; text-align:center; overflow:hidden; background:#fff; opacity:0; transform:translateY(50px); transition:0.8s; position:relative; }
+  .product-card img{ width:100%; height:auto; }
+  .product-card h3{ margin:15px 0 5px 0; font-size:1.2em; transition:0.3s; }
+  .product-card h3:hover{ color:#e50914; }
+  .product-card p{ color:#555; font-size:0.95em; margin:0 15px 10px 15px; }
+  .product-card .price{ font-weight:bold; margin-bottom:10px; }
+  .product-card .discount{ color:#e50914; font-weight:bold; margin-bottom:10px; font-size:0.95em; }
+  .product-card .buy-btn{ display:inline-block; background:#111; color:#fff; padding:10px 20px; margin-bottom:15px; border-radius:5px; font-weight:bold; transition:0.3s; }
+  .product-card .buy-btn:hover{ background:#e50914; }
+
+  /* Brand Story Section */
+  .why-choose{ max-width:900px; margin:80px auto; text-align:center; padding:0 20px; opacity:0; transform:translateY(50px); transition:0.8s; }
+  .why-choose h2{ font-size:2em; margin-bottom:20px; }
+  .why-choose p{ font-size:1.1em; color:#555; line-height:1.6; margin-bottom:15px; }
+
+  /* Newsletter Section */
+  .newsletter{ background:#111; color:#fff; padding:60px 20px; text-align:center; opacity:0; transform:translateY(50px); transition:0.8s; }
+  .newsletter h2{ font-size:2em; margin-bottom:15px; }
+  .newsletter p{ font-size:1.1em; margin-bottom:25px; color:#ccc; }
+  .newsletter input[type="email"]{ padding:12px 20px; width:250px; border-radius:4px 0 0 4px; border:none; outline:none; }
+  .newsletter button{ padding:12px 25px; border:none; background:#e50914; color:#fff; font-weight:bold; border-radius:0 4px 4px 0; cursor:pointer; transition:0.3s; }
+  .newsletter button:hover{ background:#fff; color:#111; }
+
+  /* Footer */
+  footer{ background:#111; color:#ccc; text-align:center; padding:40px 20px; font-size:0.9em; }
+
+  /* Responsive */
+  @media(max-width:768px){
+    .products{ flex-direction:column; align-items:center; }
+    .newsletter input[type="email"]{ width:100%; margin-bottom:10px; border-radius:4px; }
+    .newsletter button{ width:100%; border-radius:4px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>StreetMode</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Shop</a>
+    <a href="#why-choose">About</a>
+    <a href="#newsletter">Subscribe</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Limited-Edition Hoodie Drop</h2>
+  <p>Bold, street-ready, and designed to turn heads. Only 50 pieces available. Don’t wait — exclusivity meets urban style.</p>
+  <a href="#products" class="cta-btn">Cop Yours Now</a>
+</section>
+
+<section id="products" class="products">
+  <div class="product-card">
+    <img src="hoodie1.webp" alt="Hoodie 1">
+    <h3>Urban Black Hoodie</h3>
+    <p class="desc">Oversized premium cotton hoodie with bold street graphics. Perfect for layering or making a statement.</p>
+    <div class="price">$79</div>
+    <div class="discount">Limited Drop – Only 10 left!</div>
+    <a href="#" class="buy-btn">Buy Now</a>
+  </div>
+  <div class="product-card">
+    <img src="hoodie1.webp" alt="Hoodie 2">
+    <h3>Street Grey Hoodie</h3>
+    <p class="desc">Soft fabric, limited edition, and street-approved design. Look iconic while staying cozy.</p>
+    <div class="price">$85</div>
+    <div class="discount">Get 10% Off First 20 Orders!</div>
+    <a href="#" class="buy-btn">Buy Now</a>
+  </div>
+  <div class="product-card">
+    <img src="hoodie1.webp" alt="Hoodie 3">
+    <h3>Urban White Hoodie</h3>
+    <p class="desc">Minimalist yet bold design. Perfect for streetwear enthusiasts who want comfort and style.</p>
+    <div class="price">$82</div>
+    <div class="discount">First 15 Get Free Shipping!</div>
+    <a href="#" class="buy-btn">Buy Now</a>
+  </div>
+</section>
+
+<section id="why-choose" class="why-choose">
+  <h2>Why StreetMode?</h2>
+  <p>Every hoodie is designed to blend comfort, style, and exclusivity. Drops are limited, graphics are inspired by urban culture, and every piece tells a story.</p>
+  <p>StreetMode isn’t just clothing — it’s a lifestyle. Its a choice. Between mediocrity and premium streetwear. Make the right choice.</p>
+</section>
+
+<section id="newsletter" class="newsletter">
+  <h2>Stay Ahead of the Drop</h2>
+  <p>Be the first to know about limited editions, exclusive deals, and streetwear tips straight to your inbox.</p>
+  <form>
+    <input type="email" placeholder="Enter your email" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 StreetMode. Concept landing page showcasing high-converting streetwear copy and design.</p>
+</footer>
+
+<script>
+  // Scroll-triggered animations
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.style.opacity = 1;
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.hero h2, .hero p, .cta-btn, .product-card, .why-choose, .newsletter').forEach(el => {
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
+
